@@ -484,6 +484,7 @@ Developer-focused MCP servers and tools.
 - DefangLabs/defang — https://github.com/DefangLabs/defang
 - jarp-mcp — https://github.com/tersePrompts/jarp-mcp
 - HendryAvila/Hoofy — https://github.com/HendryAvila/Hoofy — Spec-driven development companion with persistent memory (SQLite + FTS5 + knowledge graph), adaptive change pipeline (12 flow variants), greenfield project pipeline with Clarity Gate, and business rules extraction. 32 MCP tools. Single Go binary.
+- uistax — https://uistax.com — MCP server and UI design rules for AI coding agents (Claude Code, Cursor, Windsurf, Copilot). Gives agents a 4-pt spacing grid, type hierarchy, theme tokens and all required UI states so the UI they build is consistent and doesn't look AI-generated. Works across React, React Native, Flutter, Android and iOS.
 - many others in Community Servers and Official Servers
 
 ---
